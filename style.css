@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+
+body{
+    background-color: rgb(148, 46, 46);
+     overflow-x: hidden;
+}
+.section{
+    background-image: url(images/Background.jpg);
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    position: relative;
+    height: 800px;
+        overflow: hidden;
+}
+.video-section{
+display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.video-background {
+            position: absolute;
+            /* stays fixed while scrolling */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background: linear-gradient(black black);
+            /* scales video to fill screen */
+            z-index: -1;
+            /* pushes video behind content */
+        }
+.hero-section{
+    margin-top: 150px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    top: 150px;
+    width: 100%;
+    gap: 3;
+}
+.heading{
+    color: rgb(223, 238, 13);
+    top: 150px;
+    left: 170px;
+    letter-spacing: 3px;
+     text-shadow: 0px 1px 0px #3f3d3d,
+                0px 2px 0px #3f3d3d;
+    font-weight: bold;
+    font-size: larger;
+
+}
+span img{
+    width: 35px;
+}
+#hero-search{
+    background-color: #161616;
+    border: 1px solid rgb(247, 192, 91);
+    color:rgb(247, 192, 91) ;
+}
+.section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(to bottom, transparent, #151618);
+}
+
+.dream-destiny{
+    background:linear-gradient(to top, rgba(13, 14, 15, 0.8), #151618);
+    max-height: 4550px;
+}
+
+.dream-destiny::after{
+    position: absolute;
+    /* top: 0; */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to bottom, transparent, rgba(13, 14, 15, 0.8));
+}
+
+
+.aboutus{
+   background: linear-gradient(to top, rgb(82, 80, 80), rgba(13, 14, 15, 0.8)); 
+   max-height: 1300px;
+}
+#card{
+     background-color: #161616;
+    border: 1px solid rgb(247, 192, 91);
+    color:rgb(247, 192, 91) ;
+}
+#card-body{
+      background-color: #161616;
+    border: 1px solid rgb(247, 192, 91);
+    color:rgb(247, 192, 91) ;
+}
+#card-design
+{
+    background-color: #0a0a0a;
+    border: 1px solid rgb(247, 192, 91);
+    color: rgb(247, 192, 91);
+   /* height: 500px; */
+}
+.zoom-img{
+    width: 100%;
+    transition: transform 0.3 ease;
+    display: block;
+    
+}
+.zoom-img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+}
+
+
+
+/* #destination{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+} */
+
+
+
+
+
+@media(min-width:768px){
+#card-body{
+    min-width: 45rem;
+    min-height: 35rem;
+    
+}
+#card-body img{
+   min-width: 45rem;
+   min-height: 30rem;
+}
+ .slider {
+    width: 100%;   /* ✅ keep width */
+    height: auto;  /* ✅ avoid fixed zero height */
+  }
+form{
+    width: 30rem;
+}
+}
+
+@media(min-width:1025px){
+
+.hero-section h4{
+    
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.hero-section h1{
+    font-size: 1rem;
+    
+}
+#input-field{
+    width: 30rem;
+}
+.heading h4{
+    font-size: 2rem;
+    font-weight: bold;
+}
+#card-design{
+    height: 590px;
+}
+#card-body{
+    min-width: 50rem;
+    min-height: 38rem;
+    
+}
+#card-body img{
+    
+  min-width: 100%;
+   min-height: 30rem;
+}
+ .slider {
+    width: 100%;   /* ✅ keep width */
+    height: auto;  /* ✅ avoid fixed zero height */
+  }
+form{
+    width: 40rem;
+}
+p{
+    font-size: 1rem;
+}
+}
+
+
+
+
+@media(min-width:1440px){
+
+.hero-section h4{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.hero-section h1{
+    font-size: 1.5rem;
+    
+}
+#input-field{
+    width: 30rem;
+}
+.heading h4{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+#card-design{
+    height: 550px;
+}
+#card-body{
+    min-width: 80rem;
+    min-height: 45rem;
+    
+}
+#card-body img{
+   min-width: 80rem;
+   min-height: 35rem;
+}
+ .slider {
+    width: 100%;   /* ✅ keep width */
+    height: auto;  /* ✅ avoid fixed zero height */
+  }
+form{
+    width: 40rem;
+}
+p{
+    font-size: 1rem;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @media(max) */
